@@ -1,34 +1,31 @@
 [dotfiles]
-"~/.claude/" = { source = ".claude/", mode = "symlink-each" }
+"~/.claude/" = { source = "~/.dotfiles/.claude/", mode = "symlink-each" }
 "~/.config/aerospace/aerospace.toml" = {}
 "~/.config/fish/config.fish" = {}
 "~/.config/git/config" = {}
 "~/.config/git/global-gitignore" = {}
 "~/.config/herdr/config.toml" = {}
 "~/.config/jj/config.toml" = {}
-"~/.config/ghostty/config.ghostty" = {}
 "~/.config/zsh/.zprofile" = {}
 "~/.config/zsh/.zshrc" = {}
 "~/.zshenv" = {}
+"~/.config/mise/config.toml" = { source = "~/.dotfiles/mise.macos.toml" }
 
 
 [bootstrap.packages]
 "brew:asyncapi" = "latest"
 "brew:cmake" = "latest"
 "brew:curl" = "latest"
-"brew:difftastic" = "latest"
-"brew:duckdb" = "latest"
 "brew:ffmpeg" = "latest"
 "brew:fish" = "latest"
 "brew:fzf" = "latest"
 "brew:gcc" = "latest"
+"brew:gh" = "latest"
 "brew:git" = "latest"
 "brew:gnupg" = "latest"
-"brew:herdr" = "latest"
 "brew:hurl" = "latest"
 "brew:imapsync" = "latest"
 "brew:jj" = "latest"
-"brew:jjui" = "latest"
 "brew:k9s" = "latest"
 "brew:libpq" = "latest"
 "brew:libyaml" = "latest"
@@ -40,7 +37,6 @@
 "brew:readline" = "latest"
 "brew:ripgrep" = "latest"
 "brew:sqlite" = "latest"
-"brew:tmux" = "latest"
 "brew:tree" = "latest"
 "brew:watch" = "latest"
 "brew:xpdf" = "latest"
@@ -48,19 +44,19 @@
 
 "brew-cask:1password-cli" = "latest"
 "brew-cask:1password" = "latest"
-"brew-cask:alpcanaydin/tusk/tusk" = "latest"
 "brew-cask:betterdisplay" = "latest"
 "brew-cask:brave-browser" = "latest"
+"brew-cask:dbeaver-community" = "latest"
 "brew-cask:firefox" = "latest"
-"brew-cask:font-iosevka" = "latest"
 "brew-cask:font-jetbrains-mono" = "latest"
-"brew-cask:ghostty" = "latest"
-"brew-cask:herdr-app" = "latest"
+"brew-cask:gcloud-cli" = "latest"
 "brew-cask:keepingyouawake" = "latest"
+"brew-cask:ladybird" = "latest"
 "brew-cask:nikitabobko/tap/aerospace" = "latest"
 "brew-cask:obsidian" = "latest"
 "brew-cask:onlyoffice" = "latest"
 "brew-cask:orbstack" = "latest"
+"brew-cask:rex-app" = "latest"
 "brew-cask:slack" = "latest"
 "brew-cask:spotify" = "latest"
 "brew-cask:syncthing-app" = "latest"
@@ -70,4 +66,13 @@
 "brew-cask:utm" = "latest"
 "brew-cask:visual-studio-code" = "latest"
 "brew-cask:vlc" = "latest"
-"brew-cask:zed" = "latest"
+
+
+[tools]
+"aqua:grafana/gcx" = "latest"
+claude = "latest"
+elixir = "1.20.1-otp-29"
+erlang = "29.0.1"
+go = "1.24.6"
+python = "3.11"
+ruby = "3.4.8"
