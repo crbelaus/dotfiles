@@ -15,11 +15,19 @@
     ],
     "defaultMode": "auto"
   },
-  "disableClaudeAiConnectors": true,
   "disableBundledSkills": true,
   "disableRemoteControl": true,
   "disableWorkflows": true,
   "disableArtifact": true,
+  "enabledPlugins": {},
+  "extraKnownMarketplaces": {
+    "bluelabs-llm-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "bluelabs-eu/llm-plugins"
+      }
+    }
+  },
   "outputStyle": "Concise",
   "awaySummaryEnabled": false,
   "tui": "fullscreen",
