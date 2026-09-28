@@ -10,5 +10,11 @@ eval "$(/Users/crbelaus/.local/bin/mise activate zsh)"
 # Register completions for the mise CLI itself. Needs compinit to have run first.
 eval "$(/Users/crbelaus/.local/bin/mise completion zsh)"
 
+# Use neovim as the default editor for git, jj, and other tools that open an editor.
+export EDITOR=nvim
+
+# Use emacs keybindings. Without this zsh switches to vi mode because $EDITOR contains "vi", which breaks option+arrow word movement.
+bindkey -e
+
 # Prompt: current directory in blue, then an arrow that is green if the last command succeeded or red if it failed.
 PROMPT='%F{blue}%~%f %(?.%F{green}.%F{red})❯%f '
