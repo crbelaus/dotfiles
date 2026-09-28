@@ -1,5 +1,5 @@
-font-family = "Iosevka"
-font-size = 15
+font-family = "JetBrains Mono"
+font-size = 14
 
 shell-integration-features = ssh-env,ssh-terminfo
 
