@@ -1,0 +1,46 @@
+[bootstrap.packages]
+"apt:code"                  = "latest"
+"apt:docker-buildx"         = "latest"
+"apt:docker-compose-v2"     = "latest"
+"apt:docker.io"             = "latest"
+"apt:fish"                  = "latest"
+"apt:fonts-jetbrains-mono"  = "latest"
+"apt:fzf"                   = "latest"
+"apt:neovim"                = "latest"
+"apt:1password"             = "latest"
+"apt:1password-cli"         = "latest"
+
+"flatpak-user:com.slack.Slack" = "latest"
+"flatpak-user:com.spotify.Client" = "latest"
+"flatpak-user:io.dbeaver.DBeaverCommunity" = "latest"
+"flatpak-user:md.obsidian.Obsidian" = "latest"
+
+[bootstrap.mise_shell_activate]
+bash  = true  # activation in ~/.bashrc and shims in ~/.bash_profile
+
+
+[tools]
+claude  = "latest"
+github-cli = "latest"
+gcloud  = "latest"
+herdr   = "latest"
+jj      = "latest"
+k9s     = "latest"
+
+
+[dotfiles]
+"~/.claude/"                        = { source = "~/Dotfiles/.claude/", mode = "symlink-each" }
+"~/.config/fish/config.fish"        = { source = "~/Dotfiles/.config/fish/config.fish" }
+"~/.config/git/config"              = { source = "~/Dotfiles/.config/git/config" }
+"~/.config/git/global-gitignore"    = { source = "~/Dotfiles/.config/git/global-gitignore" }
+"~/.config/herdr/config.toml"       = { source = "~/Dotfiles/.config/herdr/config.toml" }
+"~/.config/jj/config.toml"          = { source = "~/Dotfiles/.config/jj/config.toml" }
+"~/.config/mise/config.toml"        = { source = "~/Dotfiles/mise.popos.toml" }
+
+# ~/.bash_profile exists (mise writes its shims block there), so bash login shells skip ~/.profile. Resulting order:
+#   1. Put ~/.local/bin on PATH so the shims block can find mise. The stock ~/.profile adds it too late: after sourcing ~/.bashrc.
+#   2. mise shims block.
+#   3. Source ~/.profile, which loads ~/.bashrc. Its full activation then puts tool paths ahead of the shims.
+"~/.bash_profile/local-bin"         = { line = 'case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac', position = "prepend" }
+"~/.bash_profile/profile"           = { line = '[ -f ~/.profile ] && . ~/.profile' }
+"~/.bashrc/editor"                  = { line = 'export EDITOR=nvim' }
