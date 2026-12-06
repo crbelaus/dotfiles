@@ -1,6 +1,7 @@
 # Add Homebrew's bin dirs, which mise installs brew packages into but never adds to PATH.
+# Add ~/.local/bin, where mise and other user-installed binaries live.
 # -g sets it for this session only (instead of a universal variable), and duplicates are skipped automatically.
-fish_add_path -g /opt/homebrew/bin /opt/homebrew/sbin
+fish_add_path -g /opt/homebrew/bin /opt/homebrew/sbin ~/.local/bin
 
 # Use neovim as the default editor for git, jj, and other tools that open an editor. -x exports it to child processes.
 set -gx EDITOR nvim
@@ -13,7 +14,7 @@ if status is-interactive
     set -g fish_greeting
 
     # Activate mise with a prompt hook, so tool versions switch automatically when changing directories.
-    ~/.local/bin/mise activate fish | source
+    mise activate fish | source
 
     # Set up fzf key bindings: Ctrl-R (history), Ctrl-T (files), Alt-C (cd into directory).
     if type -q fzf
@@ -21,5 +22,5 @@ if status is-interactive
     end
 else
     # Non-interactive shells (scripts, editors spawning commands) get mise shims on PATH instead, which is cheaper than full activation.
-    ~/.local/bin/mise activate fish --shims | source
+    mise activate fish --shims | source
 end
