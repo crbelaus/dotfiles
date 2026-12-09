@@ -7,3 +7,7 @@ new_cwd = "follow"
 [keys]
 # Replace the default prefix of ctrl+b
 prefix = "ctrl+space"
+
+[update]
+# Don't check for version updates, the package manager does this
+version_check = false
