@@ -1,0 +1,28 @@
+[bootstrap.packages]
+"pacman:1password-cli" = "latest"
+"pacman:1password" = "latest"
+"pacman:github-cli" = "latest"
+"pacman:gke-gcloud-auth-plugin" = "latest"
+"pacman:google-cloud-cli" = "latest"
+"pacman:hurl" = "latest"
+"pacman:jujutsu" = "latest"
+"pacman:k9s"      = "latest"
+"pacman:kubectl" = "latest"
+"pacman:obsidian" = "latest"
+"pacman:slack-desktop" = "latest"
+"pacman:spotify" = "latest"
+"pacman:syncthing" = "latest"
+"pacman:tailscale" = "latest"
+"pacman:ttf-jetbrains-mono-nerd-basic" = "latest"
+"pacman:visual-studio-code-bin" = "latest"
+
+"aur:dbdelve-bin" = "latest"
+"aur:twingate" = "latest"
+
+[dotfiles]
+"~/.agents/AGENTS.md"               = { source = "~/Dotfiles/.claude/CLAUDE.md" }
+"~/.config/git/config"              = { source = "~/Dotfiles/.config/git/config" }
+"~/.config/git/global-gitignore"    = { source = "~/Dotfiles/.config/git/global-gitignore" }
+"~/.config/herdr/config.toml"       = { source = "~/Dotfiles/.config/herdr/config.toml" }
+"~/.config/jj/config.toml"          = { source = "~/Dotfiles/.config/jj/config.toml" }
+"~/.config/mise/config.toml"        = { source = "~/Dotfiles/mise.omarchy.toml" }
