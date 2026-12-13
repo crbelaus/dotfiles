@@ -1,11 +1,43 @@
 onboarding = false
 
+[theme]
+# tmux ran on the terminal's own palette (bg=default, fg=default, ANSI blue accents)
+name = "terminal"
+
+[theme.custom]
+# The tab bar sits on the terminal's own background, like tmux's bg=default, so
+# it turns see-through with the rest of the terminal under Glassy windows. With
+# no panel_bg the active tab's text falls back to surface_dim, so that is black
+# for dark text on the accent - same colors as status-left's "#[fg=black,bg=blue]"
+panel_bg = "reset"
+surface_dim = "black"
+
+[ui]
+accent = "blue"
+# tmux drew single-line dividers between adjacent panes and no outer frame
+pane_gaps = false
+pane_outer_borders = false
+# tmux had no scrollbar column beside its panes
+pane_scrollbars = false
+# kill-window and kill-session never asked
+confirm_close = false
+# automatic-rename gave windows a name without prompting
+prompt_new_tab_name = false
+# set -g mouse on
+mouse_capture = true
+# status-right had the zoom flag followed by #h
+tab_bar_right = [{ type = "zoom" }, { type = "hostname" }]
+# set -g set-titles on / set -g set-titles-string '#h:#W', where tmux's #W was
+# the basename of the pane cwd. This is what Hyprland shows in the group bar,
+# and it resolves on the server so remote sessions name the remote host.
+window_title = "{hostname}: {workspace}"
+
 [terminal]
 # Use current path on every split, window and session
 new_cwd = "follow"
 
 [keys]
-# Replace the default prefix of ctrl+b
+# Replace the default prefix (ctrl+b)
 prefix = "ctrl+space"
 
 [update]
