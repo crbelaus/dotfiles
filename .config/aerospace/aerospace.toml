@@ -76,7 +76,7 @@ gaps.outer.right = 8
     alt-shift-9 = 'move-node-to-workspace 9'
 
     alt-f = 'fullscreen'
-    alt-shift-f = 'layout floating tiling'
+    alt-t = 'layout floating tiling'
 
     alt-tab = 'workspace-back-and-forth'
     alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
