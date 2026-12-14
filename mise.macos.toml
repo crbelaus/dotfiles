@@ -23,6 +23,7 @@
 "brew:gh" = "latest"
 "brew:git" = "latest"
 "brew:gnupg" = "latest"
+"brew:herdr" = "latest"
 "brew:hurl" = "latest"
 "brew:imapsync" = "latest"
 "brew:jj" = "latest"
@@ -44,18 +45,19 @@
 
 "brew-cask:1password-cli" = "latest"
 "brew-cask:1password" = "latest"
+"brew-cask:anomaly-spaceman" = "latest"
 "brew-cask:betterdisplay" = "latest"
-"brew-cask:brave-browser" = "latest"
+"brew-cask:bramble" = "latest"
 "brew-cask:ShayanAbbas1/dbdelve/dbdelve" = "latest"
 "brew-cask:firefox" = "latest"
 "brew-cask:font-jetbrains-mono" = "latest"
+"brew-cask:ghostty" = "latest"
+"brew-cask:google-chrome" = "latest"
 "brew-cask:keepingyouawake" = "latest"
 "brew-cask:ladybird" = "latest"
-"brew-cask:nikitabobko/tap/aerospace" = "latest"
 "brew-cask:obsidian" = "latest"
 "brew-cask:onlyoffice" = "latest"
 "brew-cask:orbstack" = "latest"
-"brew-cask:rex-app" = "latest"
 "brew-cask:slack" = "latest"
 "brew-cask:spotify" = "latest"
 "brew-cask:syncthing-app" = "latest"
@@ -68,7 +70,6 @@
 
 
 [tools]
-"aqua:grafana/gcx" = "latest"
 claude = "latest"
 elixir = "1.20.1-otp-29"
 erlang = "29.0.1"
